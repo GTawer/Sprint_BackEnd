@@ -387,7 +387,6 @@ Desenvolvido colaborativamente pela equipe da turma <strong>1ID-DS</strong>, con
 
 Todos os integrantes contribuíram para a construção da solução proposta.
 
-<h2>◈ Rodapé</h2>
 
 <div align="center">
 
